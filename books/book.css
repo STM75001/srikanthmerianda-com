@@ -154,6 +154,8 @@ h2 {
   margin-top: 1rem;
 }
 
+.format-list li { max-width: 100%; }
+
 .format-list a,
 .related-list a,
 .back a {
@@ -163,13 +165,17 @@ h2 {
 
 .format-list a {
   display: inline-block;
+  max-width: 100%;
+  box-sizing: border-box;
   border: 1px solid var(--gold);
   color: var(--ink);
   padding: 0.65rem 1rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   font-size: 0.75rem;
   font-weight: 500;
+  line-height: 1.4;
+  white-space: normal;
 }
 
 .format-list a:hover,
