@@ -5,6 +5,19 @@ Each link is a Kindle ebook or an audiobook on Amazon (`https://www.amazon.com/d
 The Spanish Kindle edition is a link on book 6. It does not have its own page.
 Paperback and hardcover links are not included.
 
+## On-site pages
+
+Each row above links an on-site page to one retailer format. The on-site pages are:
+
+- https://srikanthmerianda.com/books/how-to-start-and-run-it-consultancy-business.html
+- https://srikanthmerianda.com/books/how-to-build-and-grow-your-it-consulting-startup.html
+- https://srikanthmerianda.com/books/step-by-step-guide-to-start-up-a-consulting-business.html
+- https://srikanthmerianda.com/books/the-ai-workbook.html
+- https://srikanthmerianda.com/books/an-introduction-to-ai-in-business.html
+- https://srikanthmerianda.com/books/robotic-process-automation-tools-process-automation-and-their-benefits.html
+- https://srikanthmerianda.com/books/real-world-rpa-use-cases-for-businesses.html
+- https://srikanthmerianda.com/books/steps-to-automate-manual-process-using-rpa.html
+
 | # | Book | Page | Format | Link |
 |---|------|------|--------|------|
 | 1 | How to Start and Run IT Consultancy Business | https://srikanthmerianda.com/books/how-to-start-and-run-it-consultancy-business.html | Kindle | https://www.amazon.com/dp/B01J58E8PK |
