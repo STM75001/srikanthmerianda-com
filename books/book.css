@@ -222,3 +222,13 @@ footer {
 @media (max-width: 900px) {
   .nav-links { display: none; }
 }
+
+.also-available,
+.description-inline {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-top: 1rem;
+  max-width: 62ch;
+}
+
+.description-inline { margin-bottom: 0; }
