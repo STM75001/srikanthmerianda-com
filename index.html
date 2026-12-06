@@ -646,8 +646,8 @@
   .books-header { max-width: 600px; margin-bottom: 4rem; }
   .books-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 2rem;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
     align-items: stretch;
   }
   .book-card {
@@ -674,10 +674,17 @@
     border-color: var(--gold);
   }
   .book-cover {
-    aspect-ratio: 3/4;
+    aspect-ratio: 2 / 3;
     display: flex; align-items: center; justify-content: center;
     position: relative;
     overflow: hidden;
+    background: #fff;
+  }
+  .book-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
   }
   .book-cover-1 { background: linear-gradient(145deg, #1A1F2E 0%, #0D1220 100%); }
   .book-cover-2 { background: linear-gradient(145deg, #1E3A3A 0%, #0D2020 100%); }
@@ -720,11 +727,15 @@
   }
   .book-info h3 {
     font-family: var(--ff-display);
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     font-weight: 600;
     color: var(--ink);
     margin-bottom: 0.5rem;
     line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
   .book-info p {
     font-size: 0.82rem;
@@ -1211,7 +1222,7 @@
       <p>4 Years Dedicated to Applied AI & Large Language Model Strategy</p>
     </div>
     <div class="credential-card">
-      <h3>8 Books</h3>
+      <h3>9 Books</h3>
       <p>Published Author on AI & RPA Strategy — Available on Amazon</p>
     </div>
   </div>
@@ -1262,7 +1273,7 @@
     <div class="companies-row">
       <a href="https://www.shirotechnologies.com" target="_blank" class="company-badge">⬡ Shiro Technologies</a>
       <a href="https://www.startekk.net" target="_blank" class="company-badge">⬡ Startekk</a>
-      <span class="company-badge">⬡ Amazon Author · 8 Books</span>
+      <span class="company-badge">⬡ Amazon Author · 9 Books</span>
       <span class="company-badge">⬡ Shronos.ai Platform</span>
       <span class="company-badge">⬡ Dallas, TX</span>
     </div>
@@ -1462,95 +1473,96 @@
   <div class="books-header fade-up">
     <div class="section-eyebrow">Publications</div>
     <h2>Frameworks That Leaders<br><em>Actually Use</em></h2>
-    <p class="lead">Books on IT consulting, AI in business, and robotic process automation.</p>
+    <p class="lead">My books translate complex AI and RPA transformation concepts into strategic frameworks that executives and operations leaders can apply immediately — no PhD required.</p>
   </div>
-  <!-- TODO: cover image, og:image, and alt text for each book. Cards use the title on a solid background. Do not guess a cover image. -->
   <div class="books-grid fade-up">
     <a class="book-card" href="books/how-to-start-and-run-it-consultancy-business.html">
-      <div class="book-cover book-cover-1" aria-hidden="true">
-        <div class="book-cover-text">How to Start and Run IT Consultancy Business: Become a Consultant, IT Entrepreneur or Start an Information Technology Consulting Firm (The Consulting Business Series)</div>
-        <span class="book-cover-badge">Book</span>
+      <div class="book-cover">
+        <img src="images/books/how-to-start-and-run-it-consultancy-business.jpg" width="1033" height="1500" alt="Front cover of How to Start and Run IT Consultancy Business: Become a Consultant, IT Entrepreneur or Start an Information Technology Consulting Firm (The Consulting Business Series)">
       </div>
       <div class="book-info">
         <h3>How to Start and Run IT Consultancy Business: Become a Consultant, IT Entrepreneur or Start an Information Technology Consulting Firm (The Consulting Business Series)</h3>
-        <p>A book on how to start and run an IT consultancy business.</p>
+        <p>For someone who wants to start and run an IT consultancy.</p>
         <span class="book-link">View book →</span>
       </div>
     </a>
     <a class="book-card" href="books/how-to-build-and-grow-your-it-consulting-startup.html">
-      <div class="book-cover book-cover-2" aria-hidden="true">
-        <div class="book-cover-text">How to Build and Grow Your IT Consulting Startup: Insider’s guide to successful consultancy business startup (The Consulting Business Series)</div>
-        <span class="book-cover-badge">Book</span>
+      <div class="book-cover">
+        <img src="images/books/how-to-build-and-grow-your-it-consulting-startup.jpg" width="938" height="1500" alt="Front cover of How to Build and Grow Your IT Consulting Startup: Insider’s guide to successful consultancy business startup (The Consulting Business Series)">
       </div>
       <div class="book-info">
         <h3>How to Build and Grow Your IT Consulting Startup: Insider’s guide to successful consultancy business startup (The Consulting Business Series)</h3>
-        <p>A book on how to build and grow an IT consulting startup.</p>
+        <p>For a founder who is building an IT consulting startup.</p>
         <span class="book-link">View book →</span>
       </div>
     </a>
     <a class="book-card" href="books/step-by-step-guide-to-start-up-a-consulting-business.html">
-      <div class="book-cover book-cover-3" aria-hidden="true">
-        <div class="book-cover-text">Step by Step Guide To Start Up A Consulting Business: A Practical Checklist for First-Time Consultants — Register, Set Up, and Launch Your Consulting Business (The Consulting Business Series)</div>
-        <span class="book-cover-badge">Book</span>
+      <div class="book-cover">
+        <img src="images/books/step-by-step-guide-to-start-up-a-consulting-business.jpg" width="938" height="1500" alt="Front cover of Step by Step Guide To Start Up A Consulting Business: A Practical Checklist for First-Time Consultants — Register, Set Up, and Launch Your Consulting Business (The Consulting Business Series)">
       </div>
       <div class="book-info">
         <h3>Step by Step Guide To Start Up A Consulting Business: A Practical Checklist for First-Time Consultants — Register, Set Up, and Launch Your Consulting Business (The Consulting Business Series)</h3>
-        <p>A step-by-step guide to starting up a consulting business.</p>
+        <p>For a first-time consultant who needs a checklist to register, set up, and launch.</p>
         <span class="book-link">View book →</span>
       </div>
     </a>
     <a class="book-card" href="books/the-ai-workbook.html">
-      <div class="book-cover book-cover-4" aria-hidden="true">
-        <div class="book-cover-text">The AI Workbook: Score Your Business Before You Spend a Dollar on Automation — A Practical Guide for Staffing, Offshore and Professional Services Companies</div>
-        <span class="book-cover-badge">Book</span>
+      <div class="book-cover">
+        <img src="images/books/the-ai-workbook.png" width="800" height="1200" alt="Text placeholder for the cover of The AI Workbook: Score Your Business Before You Spend a Dollar on Automation — A Practical Guide for Staffing, Offshore and Professional Services Companies">
       </div>
       <div class="book-info">
         <h3>The AI Workbook: Score Your Business Before You Spend a Dollar on Automation — A Practical Guide for Staffing, Offshore and Professional Services Companies</h3>
-        <p>A workbook on AI.</p>
+        <p>For people in staffing, offshore, and professional services who want a practical workbook on AI.</p>
         <span class="book-link">View book →</span>
       </div>
     </a>
     <a class="book-card" href="books/an-introduction-to-ai-in-business.html">
-      <div class="book-cover book-cover-2" aria-hidden="true">
-        <div class="book-cover-text">An introduction to AI in business: How Businesses Can Use AI for Data-Driven Decision-Making and Enhancing Marketing Strategies</div>
-        <span class="book-cover-badge">Book</span>
+      <div class="book-cover">
+        <img src="images/books/an-introduction-to-ai-in-business.jpg" width="1000" height="1500" alt="Front cover of An introduction to AI in business: How Businesses Can Use AI for Data-Driven Decision-Making and Enhancing Marketing Strategies">
       </div>
       <div class="book-info">
         <h3>An introduction to AI in business: How Businesses Can Use AI for Data-Driven Decision-Making and Enhancing Marketing Strategies</h3>
-        <p>An introduction to AI in business.</p>
+        <p>For someone who wants an introduction to using AI in a business.</p>
         <span class="book-link">View book →</span>
       </div>
     </a>
     <a class="book-card" href="books/robotic-process-automation-tools-process-automation-and-their-benefits.html">
-      <div class="book-cover book-cover-1" aria-hidden="true">
-        <div class="book-cover-text">Robotic Process Automation Tools, Process Automation and their Benefits: Understanding RPA and Intelligent Automation</div>
-        <span class="book-cover-badge">Book</span>
+      <div class="book-cover">
+        <img src="images/books/robotic-process-automation-tools.jpg" width="938" height="1500" alt="Front cover of Robotic Process Automation Tools, Process Automation and their Benefits: Understanding RPA and Intelligent Automation">
       </div>
       <div class="book-info">
         <h3>Robotic Process Automation Tools, Process Automation and their Benefits: Understanding RPA and Intelligent Automation</h3>
-        <p>A book on robotic process automation tools, process automation, and their benefits.</p>
+        <p>For someone who wants to understand RPA tools and intelligent automation.</p>
         <span class="book-link">View book →</span>
       </div>
     </a>
     <a class="book-card" href="books/real-world-rpa-use-cases-for-businesses.html">
-      <div class="book-cover book-cover-3" aria-hidden="true">
-        <div class="book-cover-text">Real World RPA Use Cases for Businesses : To Save Money And Increase Productivity</div>
-        <span class="book-cover-badge">Book</span>
+      <div class="book-cover">
+        <img src="images/books/real-world-rpa-use-cases-for-businesses.jpg" width="1050" height="1500" alt="Front cover of Real World RPA Use Cases for Businesses : To Save Money And Increase Productivity">
       </div>
       <div class="book-info">
         <h3>Real World RPA Use Cases for Businesses : To Save Money And Increase Productivity</h3>
-        <p>A book of real world RPA use cases for businesses.</p>
+        <p>For a business looking at real-world RPA use cases.</p>
         <span class="book-link">View book →</span>
       </div>
     </a>
     <a class="book-card" href="books/steps-to-automate-manual-process-using-rpa.html">
-      <div class="book-cover book-cover-4" aria-hidden="true">
-        <div class="book-cover-text">STEPS TO AUTOMATE MANUAL PROCESS USING RPA OR ROBOTIC PROCESS TOOLS: THE BEST METHODS, TRICKS AND STEPS FOR SUCCESSFUL ROBOTIC PROCESS AUTOMATION TO ACHIEVE HIGH ROI (Automation Series Book 3)</div>
-        <span class="book-cover-badge">Book</span>
+      <div class="book-cover">
+        <img src="images/books/steps-to-automate-manual-process-using-rpa.jpg" width="1160" height="1500" alt="Front cover of STEPS TO AUTOMATE MANUAL PROCESS USING RPA OR ROBOTIC PROCESS TOOLS: THE BEST METHODS, TRICKS AND STEPS FOR SUCCESSFUL ROBOTIC PROCESS AUTOMATION TO ACHIEVE HIGH ROI (Automation Series Book 3)">
       </div>
       <div class="book-info">
         <h3>STEPS TO AUTOMATE MANUAL PROCESS USING RPA OR ROBOTIC PROCESS TOOLS: THE BEST METHODS, TRICKS AND STEPS FOR SUCCESSFUL ROBOTIC PROCESS AUTOMATION TO ACHIEVE HIGH ROI (Automation Series Book 3)</h3>
-        <p>A book on steps to automate a manual process using RPA.</p>
+        <p>For someone who wants steps to automate a manual process with RPA.</p>
+        <span class="book-link">View book →</span>
+      </div>
+    </a>
+    <a class="book-card" href="books/herramientas-roboticas-de-automatizacion-de-procesos.html">
+      <div class="book-cover">
+        <img src="images/books/herramientas-roboticas-de-automatizacion-de-procesos.png" width="800" height="1200" alt="Text placeholder for the cover of Herramientas robóticas de automatización de procesos, automatización de procesos y sus beneficios: Comprender la RPA y la Automatización Inteligente (Spanish Edition)">
+      </div>
+      <div class="book-info">
+        <h3>Herramientas robóticas de automatización de procesos, automatización de procesos y sus beneficios: Comprender la RPA y la Automatización Inteligente (Spanish Edition)</h3>
+        <p>For a Spanish-speaking reader who wants the RPA tools book in Spanish.</p>
         <span class="book-link">View book →</span>
       </div>
     </a>
