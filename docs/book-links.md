@@ -1,12 +1,12 @@
 # Book links
 
-Draft catalog map for the nine book pages. It lists every outbound link on those pages and every internal link between the book pages, the homepage, and the contact page.
+Draft catalog map for the eight books. The Spanish edition is Book 6 in Spanish and has its own page. This file lists every outbound link on those pages and every internal link between the book pages, the homepage, and the contact page.
 
 Books 1–3 point at the hub homepage. Books 4–8 and the Spanish edition point at the free Shronos Snapshot. Each book page has one next-step link.
 
 ## Outbound links
 
-Amazon links use `https://www.amazon.com/dp/ID`. The next step is the only other outbound link, and only on books 4–8 and the Spanish edition.
+Amazon links use `https://www.amazon.com/dp/ID`. Books 4–8 and the Spanish edition of Book 6 also link to the free Shronos Snapshot. Books 1 and 6 each have one “Other ebook stores” link.
 
 ### 1. How to Start and Run IT Consultancy Business
 
@@ -16,6 +16,7 @@ Amazon links use `https://www.amazon.com/dp/ID`. The next step is the only other
 - Paperback: https://www.amazon.com/dp/1536815462
 - Hardcover: https://www.amazon.com/dp/B0HC4S363Q
 - Audiobook: https://www.amazon.com/dp/B01L7Z2B9O
+- Other ebook stores: https://books2read.com/u/m05pKY
 - Next step: https://srikanthmerianda.com/
 
 ### 2. How to Build and Grow Your IT Consulting Startup
@@ -64,6 +65,8 @@ Amazon links use `https://www.amazon.com/dp/ID`. The next step is the only other
 - Kindle: https://www.amazon.com/dp/B0HK8HPBZK
 - Paperback: https://www.amazon.com/dp/B0HK91TL38
 - Hardcover: https://www.amazon.com/dp/B0HKCXSFVR
+- Other ebook stores: https://books2read.com/u/mVdrN5
+- Also in Spanish: https://srikanthmerianda.com/books/herramientas-roboticas-de-automatizacion-de-procesos.html
 - Next step: https://shronos.ai/snapshot
 
 ### 7. Real World RPA Use Cases for Businesses
@@ -92,10 +95,9 @@ Amazon links use `https://www.amazon.com/dp/ID`. The next step is the only other
 
 ## Store links skipped
 
-- Draft2Digital for books 1 and 6: no verified Draft2Digital or Books2Read product URL, so nothing was added. Pages on other retailers that mention Draft2Digital as a distributor were not used.
+- Books 1 and 6 link to other ebook stores through the Books2Read URLs above. No other store is listed for books 2, 3, and 4.
 - IngramSpark: not named.
 - Google Play: not listed.
-- No other store for books 2, 3, and 4.
 - Book 4 has no audiobook.
 - Book 6 has no 2026 audiobook. The 2018 audiobook B07F1GZL9D and the 2018 Kindle B07DBRTB56 are not linked.
 - Books 7 and 8 have no paperback and no hardcover.
@@ -152,7 +154,7 @@ Book-page navigation is the same on every book page and is listed once. Related-
 | books/an-introduction-to-ai-in-business.html | books/the-ai-workbook.html |
 | books/robotic-process-automation-tools-process-automation-and-their-benefits.html | books/real-world-rpa-use-cases-for-businesses.html |
 | books/robotic-process-automation-tools-process-automation-and-their-benefits.html | books/steps-to-automate-manual-process-using-rpa.html |
-| books/robotic-process-automation-tools-process-automation-and-their-benefits.html | books/herramientas-roboticas-de-automatizacion-de-procesos.html |
+| books/robotic-process-automation-tools-process-automation-and-their-benefits.html | books/herramientas-roboticas-de-automatizacion-de-procesos.html (Also in Spanish) |
 | books/real-world-rpa-use-cases-for-businesses.html | books/robotic-process-automation-tools-process-automation-and-their-benefits.html |
 | books/real-world-rpa-use-cases-for-businesses.html | books/steps-to-automate-manual-process-using-rpa.html |
 | books/steps-to-automate-manual-process-using-rpa.html | books/robotic-process-automation-tools-process-automation-and-their-benefits.html |
@@ -173,7 +175,6 @@ Book-page navigation is the same on every book page and is listed once. Related-
 | Robotic Process Automation Tools, Process Automation and their Benefits: Understanding RPA and Intelligent Automation | books/robotic-process-automation-tools-process-automation-and-their-benefits.html |
 | Real World RPA Use Cases for Businesses : To Save Money And Increase Productivity | books/real-world-rpa-use-cases-for-businesses.html |
 | STEPS TO AUTOMATE MANUAL PROCESS USING RPA OR ROBOTIC PROCESS TOOLS: THE BEST METHODS, TRICKS AND STEPS FOR SUCCESSFUL ROBOTIC PROCESS AUTOMATION TO ACHIEVE HIGH ROI (Automation Series Book 3) | books/steps-to-automate-manual-process-using-rpa.html |
-| Herramientas robóticas de automatización de procesos, automatización de procesos y sus beneficios: Comprender la RPA y la Automatización Inteligente (Spanish Edition) | books/herramientas-roboticas-de-automatizacion-de-procesos.html |
 
 ### Contact page book list
 
@@ -187,5 +188,4 @@ Book-page navigation is the same on every book page and is listed once. Related-
 | → Robotic Process Automation Tools, Process Automation and their Benefits | books/robotic-process-automation-tools-process-automation-and-their-benefits.html |
 | → Real World RPA Use Cases for Businesses | books/real-world-rpa-use-cases-for-businesses.html |
 | → Steps to Automate Manual Process Using RPA | books/steps-to-automate-manual-process-using-rpa.html |
-| → Herramientas robóticas de automatización de procesos | books/herramientas-roboticas-de-automatizacion-de-procesos.html |
 
