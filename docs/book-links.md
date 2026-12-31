@@ -6,7 +6,7 @@ Books 1–3 point at the hub homepage. Books 4–8 and the Spanish edition point
 
 ## Outbound links
 
-Amazon links use `https://www.amazon.com/dp/ID`. Books 4–8 and the Spanish edition of Book 6 also link to the free Shronos Snapshot. Books 1 and 6 each have one “Other ebook stores” link.
+Amazon links use `https://www.amazon.com/dp/ID`, with no affiliate tags. Books 1, 2, 3, and 6 also have an Ingram paperback link. Books 4–8 and the Spanish edition of Book 6 link to the free Shronos Snapshot.
 
 ### 1. How to Start and Run IT Consultancy Business
 
@@ -14,9 +14,9 @@ Amazon links use `https://www.amazon.com/dp/ID`. Books 4–8 and the Spanish edi
 - Exact title: How to Start and Run IT Consultancy Business: Become a Consultant, IT Entrepreneur or Start an Information Technology Consulting Firm (The Consulting Business Series)
 - Kindle: https://www.amazon.com/dp/B01J58E8PK
 - Paperback: https://www.amazon.com/dp/1536815462
+- Ingram paperback: https://dub.sh/sm-b1-p
 - Hardcover: https://www.amazon.com/dp/B0HC4S363Q
 - Audiobook: https://www.amazon.com/dp/B01L7Z2B9O
-- Other ebook stores: https://books2read.com/u/m05pKY
 - Next step: https://srikanthmerianda.com/
 
 ### 2. How to Build and Grow Your IT Consulting Startup
@@ -25,6 +25,7 @@ Amazon links use `https://www.amazon.com/dp/ID`. Books 4–8 and the Spanish edi
 - Exact title: How to Build and Grow Your IT Consulting Startup: Insider’s guide to successful consultancy business startup (The Consulting Business Series)
 - Kindle: https://www.amazon.com/dp/B01LZ9ZDOE
 - Paperback: https://www.amazon.com/dp/1539339033
+- Ingram paperback: https://dub.sh/sm-b2-p
 - Hardcover: https://www.amazon.com/dp/B0HBRBZ99N
 - Audiobook: https://www.amazon.com/dp/B01M2VMYTU
 - Next step: https://srikanthmerianda.com/
@@ -35,6 +36,7 @@ Amazon links use `https://www.amazon.com/dp/ID`. Books 4–8 and the Spanish edi
 - Exact title: Step by Step Guide To Start Up A Consulting Business: A Practical Checklist for First-Time Consultants — Register, Set Up, and Launch Your Consulting Business (The Consulting Business Series)
 - Kindle: https://www.amazon.com/dp/B01M7NPYLT
 - Paperback: https://www.amazon.com/dp/1539144143
+- Ingram paperback: https://dub.sh/sm-b3-p
 - Hardcover: https://www.amazon.com/dp/B0HC1D5WLM
 - Audiobook: https://www.amazon.com/dp/B0HFH7YW7K
 - Next step: https://srikanthmerianda.com/
@@ -42,7 +44,7 @@ Amazon links use `https://www.amazon.com/dp/ID`. Books 4–8 and the Spanish edi
 ### 4. The AI Workbook
 
 - Page: https://srikanthmerianda.com/books/the-ai-workbook.html
-- Exact title: The AI Workbook: Score Your Business Before You Spend a Dollar on Automation — A Practical Guide for Staffing, Offshore and Professional Services Companies
+- Exact title: The AI Workbook
 - Kindle: https://www.amazon.com/dp/B0HLQ25NGY
 - Paperback: https://www.amazon.com/dp/B0HKB891XC
 - Hardcover: https://www.amazon.com/dp/B0HH8JB2VV
@@ -64,8 +66,8 @@ Amazon links use `https://www.amazon.com/dp/ID`. Books 4–8 and the Spanish edi
 - Exact title: Robotic Process Automation Tools, Process Automation and their Benefits: Understanding RPA and Intelligent Automation
 - Kindle: https://www.amazon.com/dp/B0HK8HPBZK
 - Paperback: https://www.amazon.com/dp/B0HK91TL38
+- Ingram paperback: https://dub.sh/sm-b6-p
 - Hardcover: https://www.amazon.com/dp/B0HKCXSFVR
-- Other ebook stores: https://books2read.com/u/mVdrN5
 - Also in Spanish: https://srikanthmerianda.com/books/herramientas-roboticas-de-automatizacion-de-procesos.html
 - Next step: https://shronos.ai/snapshot
 
@@ -95,9 +97,8 @@ Amazon links use `https://www.amazon.com/dp/ID`. Books 4–8 and the Spanish edi
 
 ## Store links skipped
 
-- Books 1 and 6 link to other ebook stores through the Books2Read URLs above. No other store is listed for books 2, 3, and 4.
-- IngramSpark: not named.
-- Google Play: not listed.
+- Book 4 has no Ingram link.
+- Google Play, Draft2Digital, and Books2Read are not linked.
 - Book 4 has no audiobook.
 - Book 6 has no 2026 audiobook. The 2018 audiobook B07F1GZL9D and the 2018 Kindle B07DBRTB56 are not linked.
 - Books 7 and 8 have no paperback and no hardcover.
@@ -170,7 +171,7 @@ Book-page navigation is the same on every book page and is listed once. Related-
 | How to Start and Run IT Consultancy Business: Become a Consultant, IT Entrepreneur or Start an Information Technology Consulting Firm (The Consulting Business Series) | books/how-to-start-and-run-it-consultancy-business.html |
 | How to Build and Grow Your IT Consulting Startup: Insider’s guide to successful consultancy business startup (The Consulting Business Series) | books/how-to-build-and-grow-your-it-consulting-startup.html |
 | Step by Step Guide To Start Up A Consulting Business: A Practical Checklist for First-Time Consultants — Register, Set Up, and Launch Your Consulting Business (The Consulting Business Series) | books/step-by-step-guide-to-start-up-a-consulting-business.html |
-| The AI Workbook: Score Your Business Before You Spend a Dollar on Automation — A Practical Guide for Staffing, Offshore and Professional Services Companies | books/the-ai-workbook.html |
+| The AI Workbook | books/the-ai-workbook.html |
 | An introduction to AI in business: How Businesses Can Use AI for Data-Driven Decision-Making and Enhancing Marketing Strategies | books/an-introduction-to-ai-in-business.html |
 | Robotic Process Automation Tools, Process Automation and their Benefits: Understanding RPA and Intelligent Automation | books/robotic-process-automation-tools-process-automation-and-their-benefits.html |
 | Real World RPA Use Cases for Businesses : To Save Money And Increase Productivity | books/real-world-rpa-use-cases-for-businesses.html |
